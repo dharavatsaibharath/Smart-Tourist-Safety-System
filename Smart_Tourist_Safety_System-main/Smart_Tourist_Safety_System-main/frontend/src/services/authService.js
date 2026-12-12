@@ -1,0 +1,27 @@
+import API from "./apiClient";
+
+export const login=(data)=>{
+
+return API.post("/auth/login", data);
+
+};
+
+export const forgotPassword=(email)=>{
+
+return API.post("/auth/forgot-password",{
+
+email
+
+});
+
+};
+
+export const resetPassword=(token,password)=>{
+
+return API.post(`/auth/reset-password/${token}`,{
+
+password
+
+});
+
+};
